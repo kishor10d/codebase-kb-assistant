@@ -1,4 +1,4 @@
-# Project RAG Assistant
+# Codebase KB Assistant
 
 A local knowledge-base assistant for a software project. It answers questions about one project using only that project's code and documentation, cites the files it used, asks follow-up questions when a request is vague, and declines anything unrelated. One installation can serve many projects; each project is its own knowledge base.
 

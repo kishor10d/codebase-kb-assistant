@@ -1,5 +1,5 @@
 {
-  "name": "project-rag-assistant",
+  "name": "codebase-kb-assistant",
   "version": "1.0.0",
   "description": "Project-scoped knowledge-base assistant: answers questions about a codebase using only that codebase (local Ollama + Qdrant).",
   "main": "dist/agent/project-assistant.js",
