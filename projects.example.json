@@ -1,0 +1,18 @@
+{
+  "defaultProject": "my-app",
+  "projects": [
+    {
+      "id": "my-app",
+      "name": "My App",
+      "repoPath": "D:/Projects/my-app",
+      "description": "One or two sentences on what the project is. Used to tell project questions apart from unrelated ones. Leave empty to use the README introduction."
+    },
+    {
+      "id": "another-app",
+      "name": "Another App",
+      "repoPath": "D:/Projects/another-app",
+      "description": "",
+      "collection": "kb_another_app"
+    }
+  ]
+}

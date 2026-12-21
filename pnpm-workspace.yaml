@@ -1,0 +1,8 @@
+packages:
+  - web
+
+allowBuilds:
+  esbuild: false
+
+minimumReleaseAgeExclude:
+  - vite@8.4.5

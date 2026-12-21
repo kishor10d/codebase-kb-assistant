@@ -1,0 +1,44 @@
+{
+  "name": "project-rag-assistant",
+  "version": "1.0.0",
+  "description": "Project-scoped knowledge-base assistant: answers questions about a codebase using only that codebase (local Ollama + Qdrant).",
+  "main": "dist/agent/project-assistant.js",
+  "scripts": {
+    "chat": "tsx src/cli/chat.ts",
+    "ingest": "tsx scripts/ingest-project.ts",
+    "test:agent": "tsx scripts/test-agent.ts",
+    "test:retrieval": "tsx scripts/test-retrieval.ts",
+    "test:rag": "tsx scripts/test-rag.ts",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p tsconfig.scripts.json",
+    "build": "tsc",
+    "start": "node dist/server/server.js",
+    "dev": "pnpm run \"/^dev:/\"",
+    "dev:api": "tsx watch src/server/server.ts",
+    "dev:web": "pnpm --filter web dev",
+    "server": "tsx src/server/server.ts",
+    "build:web": "pnpm --filter web build",
+    "start:cli": "node dist/cli/chat.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.19.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.20.0",
+    "dotenv": "^18.0.10",
+    "ignore": "^7.0.18",
+    "typescript": "6.0.3",
+    "zod": "^4.6.7"
+  }
+}
